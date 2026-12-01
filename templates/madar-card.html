@@ -1,0 +1,42 @@
+<!doctype html>
+<!--
+  Madar card template — design «العاجل الجريء» (approved by Faisal, Dec 2026).
+  Copy this file, replace the 4 placeholders, keep everything else as is:
+    BADGE    → place or category, 1-2 words (e.g. الأردن / الكويت / غريبة / رقم اليوم)
+    KICKER   → tiny label next to the badge (e.g. متداول الآن / ترند / بالأرقام)
+    HEADLINE → the hook, max ~12 words. Wrap the key words or number in <span class="hl">…</span> (yellow).
+    SUB      → one short supporting line or a short quote, max ~18 words. Delete the <p> if not needed.
+  Render: python3 /home/claude/madar-media/tools/render.py card.html out.png
+-->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:C;font-weight:400;src:url(file:///home/claude/madar-media/fonts/cairo/cairo-arabic-400-normal.woff2) format("woff2"),url(file:///home/claude/madar-media/fonts/cairo/cairo-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:C;font-weight:700;src:url(file:///home/claude/madar-media/fonts/cairo/cairo-arabic-700-normal.woff2) format("woff2")}
+@font-face{font-family:C;font-weight:700;unicode-range:U+0000-00FF;src:url(file:///home/claude/madar-media/fonts/cairo/cairo-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:C;font-weight:900;src:url(file:///home/claude/madar-media/fonts/cairo/cairo-arabic-900-normal.woff2) format("woff2")}
+@font-face{font-family:C;font-weight:900;unicode-range:U+0000-00FF;src:url(file:///home/claude/madar-media/fonts/cairo/cairo-latin-900-normal.woff2) format("woff2")}
+html,body{margin:0;padding:0}
+body{width:1200px;height:675px;background:#0b0b0b;color:#fff;font-family:C,"DejaVu Sans",sans-serif;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.top{padding:56px 64px 0;display:flex;flex-direction:column;gap:22px}
+.row{display:flex;gap:14px;align-items:center}
+.badge{background:#ffd400;color:#0b0b0b;font-weight:900;font-size:26px;padding:6px 22px}
+.kicker{color:#ffd400;font-weight:700;font-size:24px}
+h1{margin:0;font-weight:900;font-size:74px;line-height:1.15}
+.hl{color:#ffd400}
+p{margin:0;font-size:30px;line-height:1.5;color:#d6d6d6;max-width:980px}
+.bar{background:#ffd400;color:#0b0b0b;display:flex;justify-content:space-between;align-items:center;padding:16px 64px}
+.bar b{font-weight:900;font-size:32px}
+.bar span{font-weight:700;font-size:22px}
+</style>
+</head>
+<body>
+<div class="top">
+<div class="row"><span class="badge">BADGE</span><span class="kicker">KICKER</span></div>
+<h1>HEADLINE</h1>
+<p>SUB</p>
+</div>
+<div class="bar"><b>مدار</b><span dir="ltr">@Madar_now</span></div>
+</body>
+</html>
